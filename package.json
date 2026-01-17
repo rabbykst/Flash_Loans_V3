@@ -14,9 +14,9 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@openzeppelin/contracts": "^4.3.2",
+    "@openzeppelin/contracts": "^4.9.6",
     "@truffle/hdwallet-provider": "^2.0.0",
     "dotenv": "^10.0.0",
-    "web3": "^1.6.0"
+    "web3": "^4.16.0"
   }
 }
